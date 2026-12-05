@@ -15,8 +15,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/webmilmind1/directus-extension-deskcrew/stargazers"><img src="https://img.shields.io/github/stars/webmilmind1/directus-extension-deskcrew?style=flat&logo=github&label=Stars&color=ffd33d" alt="GitHub stars"></a>
-  <a href="https://github.com/webmilmind1/directus-extension-deskcrew"><img src="https://img.shields.io/github/license/webmilmind1/directus-extension-deskcrew?style=flat&label=License&color=e3a82b" alt="License"></a>
+  <a href="https://github.com/deskcrew-io/directus-extension-deskcrew/stargazers"><img src="https://img.shields.io/github/stars/deskcrew-io/directus-extension-deskcrew?style=flat&logo=github&label=Stars&color=ffd33d" alt="GitHub stars"></a>
+  <a href="https://github.com/deskcrew-io/directus-extension-deskcrew"><img src="https://img.shields.io/github/license/deskcrew-io/directus-extension-deskcrew?style=flat&label=License&color=e3a82b" alt="License"></a>
 </p>
 
 <p align="center">
@@ -29,7 +29,9 @@
   <a href="https://www.youtube.com/channel/UCW7g7TLiUbnK8zWF513ckFA"><img src="https://img.shields.io/badge/Watch_on_YouTube-FF0000?style=for-the-badge&logoColor=white&logo=youtube" alt="Watch on YouTube"></a>
 </p>
 
-<p align="center"><i>⭐ Help more people find DeskCrew. Star this repo!</i></p>
+<p align="center">
+  <a href="https://github.com/deskcrew-io/directus-extension-deskcrew"><img src="https://deskcrew.io/packages/deskcrew-star.gif" alt="Find DeskCrew useful? Star this repository. One click helps other small teams find us." width="640"></a>
+</p>
 <!-- deskcrew-header:end -->
 
 ![Directus items become DeskCrew tickets: install, configure, every new form entry lands in your inbox](https://deskcrew.io/packages/deskcrew-directus.gif)

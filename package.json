@@ -1,6 +1,6 @@
 {
   "name": "directus-extension-deskcrew",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Directus hook that turns new items in chosen collections (contact forms, feedback, support requests) into DeskCrew support tickets.",
   "keywords": [
     "directus",

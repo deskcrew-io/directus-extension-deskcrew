@@ -1,6 +1,6 @@
 {
   "name": "directus-extension-deskcrew",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Directus hook that turns new items in chosen collections (contact forms, feedback, support requests) into DeskCrew support tickets.",
   "keywords": [
     "directus",
@@ -41,7 +41,7 @@
     "type": "hook",
     "path": "index.js",
     "source": "index.js",
-    "host": "^10.10.0 || ^11.0.0"
+    "host": "^10.10.0 || ^11.0.0 || ^12.0.0"
   },
   "engines": {
     "node": ">=18"
